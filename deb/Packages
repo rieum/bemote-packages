@@ -1,0 +1,15 @@
+Package: bemote-witness
+Version: 1.12.0
+Architecture: amd64
+Maintainer: The BeMote contributors <noreply@bemote.invalid>
+Depends: systemd
+Section: net
+Priority: optional
+Homepage: https://github.com/rieum/bemote-packages
+Description: BeMote witness: lets a standby BeMote server take over by itself
+ Runs on a third machine, such as the reverse proxy, and makes sure that only
+ one of two BeMote servers is active. It holds no passwords and no BeMote data.
+Filename: ./bemote-witness_1.12.0_amd64.deb
+Size: 13365500
+SHA256: 519f1c5e14b21f0eb8f7903892ccecd0ae155014c1ed7d81c14d43c210476019
+
